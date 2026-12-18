@@ -1,435 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Aim2Abroad Education provides international study abroad counselling, university admissions and student visa guidance for the UK, Australia, Canada, Germany, New Zealand and Europe.">
-<title>Aim2Abroad Education | Your Global Education Partner</title>
-
-<style>
-:root {
-  --navy:#102747;
-  --blue:#2455a4;
-  --gold:#d8ad59;
-  --light:#f5f7fb;
-  --text:#26364a;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--text);
-  line-height:1.65;
-}
-a {text-decoration:none;color:inherit}
-.container {width:min(1120px,92%);margin:auto}
-header {
-  background:white;
-  position:sticky;
-  top:0;
-  z-index:10;
-  box-shadow:0 2px 12px #10274712;
-}
-.nav {
-  min-height:82px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-.logo img {
-  display:block;
-  width:205px;
-  max-height:68px;
-  object-fit:contain;
-}
-nav {display:flex;align-items:center;gap:22px;font-size:14px;font-weight:600}
-nav a:hover {color:var(--blue)}
-.btn {
-  display:inline-block;
-  background:var(--gold);
-  color:var(--navy);
-  padding:12px 22px;
-  border-radius:5px;
-  font-weight:700;
-}
-.btn-blue {background:var(--blue);color:white}
-.hero {
-  color:white;
-  background:linear-gradient(90deg,#102747ee,#102747a8),
-  url("https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1800&q=85") center/cover;
-  padding:105px 0;
-}
-.hero-content {max-width:720px}
-.eyebrow {
-  color:var(--gold);
-  font-weight:700;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  font-size:13px;
-}
-.hero h1 {font-size:clamp(36px,5vw,57px);line-height:1.15;margin:18px 0}
-.hero p {font-size:18px;max-width:650px;color:#eef3fb;margin-bottom:28px}
-.hero-actions {display:flex;gap:14px;flex-wrap:wrap}
-.outline-btn {
-  border:1px solid white;color:white;padding:11px 22px;border-radius:5px;
-  font-weight:700;
-}
-section {padding:76px 0}
-.section-heading {text-align:center;max-width:720px;margin:0 auto 38px}
-.section-heading h2 {color:var(--navy);font-size:clamp(27px,4vw,36px);margin-bottom:10px}
-.section-heading p {color:#657286}
-.intro-grid {display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
-.intro-grid h2 {font-size:34px;color:var(--navy);line-height:1.25;margin-bottom:18px}
-.intro-grid p {margin-bottom:14px;color:#5c6878}
-.intro-image {
-  min-height:320px;border-radius:12px;
-  background:url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=85") center/cover;
-}
-.destinations {background:var(--light)}
-.destination-grid {
-  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
-}
-.destination {
-  background:white;border-radius:10px;overflow:hidden;
-  box-shadow:0 5px 22px #1027470d;
-  transition:transform .2s;
-}
-.destination:hover {transform:translateY(-5px)}
-.destination img {width:100%;height:180px;object-fit:cover;display:block}
-.destination-info {padding:20px}
-.destination h3 {color:var(--navy);font-size:21px;margin-bottom:7px}
-.destination p {font-size:14px;color:#687487}
-.destination .tag {
-  display:inline-block;color:var(--blue);font-size:11px;
-  font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:7px;
-}
-.services-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service {
-  border:1px solid #e6eaf0;border-radius:9px;padding:25px;
-  background:white;
-}
-.service .number {font-size:25px;color:var(--gold);font-weight:800}
-.service h3 {color:var(--navy);margin:10px 0}
-.service p {font-size:14px;color:#657286}
-.why {background:var(--navy);color:white}
-.why .section-heading h2 {color:white}
-.why .section-heading p {color:#d5deea}
-.why-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.why-item {padding:20px;border:1px solid #ffffff25;border-radius:8px}
-.why-item h3 {color:var(--gold);margin-bottom:8px;font-size:18px}
-.why-item p {font-size:14px;color:#e0e7f0}
-.agent {
-  background:linear-gradient(110deg,#f6f8fc,#edf2fa);
-}
-.agent-inner {
-  display:flex;align-items:center;justify-content:space-between;
-  gap:35px;flex-wrap:wrap;
-}
-.agent-inner h2 {font-size:32px;color:var(--navy);margin-bottom:12px}
-.agent-inner p {max-width:680px;color:#657286}
-.contact-grid {display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.contact-grid h2 {font-size:32px;color:var(--navy);margin-bottom:14px}
-.contact-details {margin-top:20px}
-.contact-details p {margin:12px 0}
-.contact-details strong {color:var(--navy)}
-.contact-panel {
-  background:var(--light);padding:28px;border-radius:10px;
-}
-.contact-panel h3 {color:var(--navy);margin-bottom:10px}
-.contact-panel p {margin-bottom:18px;color:#657286}
-footer {background:#091b32;color:white;padding:40px 0 20px}
-.footer-grid {display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
-.footer-logo {width:190px;max-height:65px;object-fit:contain;background:white;padding:5px;border-radius:4px}
-footer h3 {color:var(--gold);margin-bottom:12px}
-footer p,footer a {font-size:14px;color:#d5deea}
-footer a:hover {color:var(--gold)}
-.footer-bottom {border-top:1px solid #ffffff20;margin-top:30px;padding-top:18px;text-align:center;font-size:12px;color:#aebdce}
-.whatsapp {
-  position:fixed;right:20px;bottom:20px;z-index:20;
-  background:#20b968;color:white;padding:13px 18px;
-  border-radius:30px;font-weight:700;box-shadow:0 4px 15px #0003;
-}
-@media(max-width:800px) {
-  .nav {padding:12px 0;flex-direction:column}
-  nav {justify-content:center;flex-wrap:wrap;gap:12px}
-  .intro-grid,.contact-grid {grid-template-columns:1fr}
-  .destination-grid,.services-grid {grid-template-columns:repeat(2,1fr)}
-  .why-grid {grid-template-columns:repeat(2,1fr)}
-  .hero {padding:75px 0}
-}
-@media(max-width:520px) {
-  nav {font-size:12px}
-  .logo img {width:180px}
-  .destination-grid,.services-grid,.why-grid,.footer-grid {grid-template-columns:1fr}
-  section {padding:55px 0}
-  .hero p {font-size:16px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aim2Abroad Education helps students explore international study opportunities and navigate university applications.">
+  <title>Aim2Abroad Education | Study Abroad Guidance</title>
+  <link rel="canonical" href="https://aim2abroad.com/">
+  <style>
+    :root{--navy:#102747;--blue:#2455a4;--gold:#d8ad59;--ink:#1d2939;--muted:#667085;--pale:#f4f7fb;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+    a{text-decoration:none;color:inherit}.container{width:min(1120px,92%);margin:auto}
+    header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 14px #10274712}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}
+    .brand{font-weight:800;color:var(--navy);font-size:20px;line-height:1.15}.brand span{display:block;color:var(--gold);font-size:11px;letter-spacing:2px;margin-top:4px}
+    nav{display:flex;gap:22px;align-items:center;font-size:14px;color:#344054}nav a:hover{color:var(--blue)}
+    .btn{display:inline-block;background:var(--gold);color:#14243a;padding:12px 20px;border-radius:7px;font-weight:700;border:0;cursor:pointer}
+    .btn.secondary{background:transparent;border:1px solid #ffffff99;color:#fff;margin-left:8px}
+    .hero{background:linear-gradient(110deg,#102747f2,#183d70e8),url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:105px 0 100px}
+    .hero-copy{max-width:690px}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(36px,5vw,58px);line-height:1.12;margin:16px 0}.hero p{font-size:18px;color:#e7edf6;max-width:610px;margin-bottom:28px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head h2{font-size:32px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+    .eyebrow.dark{color:var(--blue)}.grid{display:grid;gap:20px}.countries{grid-template-columns:repeat(3,1fr)}
+    .country{border:1px solid #e5eaf1;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #1027470a}
+    .country img{width:100%;height:155px;object-fit:cover;display:block}.country div{padding:17px}.country h3{margin:0 0 5px;color:var(--navy)}.country p{margin:0;color:var(--muted);font-size:14px}
+    .services{background:var(--pale)}.service-grid{grid-template-columns:repeat(3,1fr)}.service{background:#fff;border-radius:12px;padding:24px;border:1px solid #e6ebf2}
+    .service .symbol{width:42px;height:42px;border-radius:10px;background:#edf3fc;color:var(--blue);display:grid;place-items:center;font-size:21px}
+    .service h3{color:var(--navy);margin:15px 0 7px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.why-grid img{width:100%;border-radius:14px;max-height:390px;object-fit:cover}
+    .checks{padding:0;list-style:none}.checks li{margin:13px 0;color:#475467}.checks li:before{content:"✓";color:#b18432;font-weight:bold;margin-right:10px}
+    .steps{grid-template-columns:repeat(4,1fr)}.step{border-top:3px solid var(--gold);background:var(--pale);padding:20px;border-radius:0 0 10px 10px}.step b{color:var(--blue);font-size:13px}.step h3{color:var(--navy);font-size:17px;margin:8px 0}
+    .contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d3dceb}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;align-items:start}.contact-info p{color:#d3dceb}
+    form{background:#fff;color:var(--ink);padding:25px;border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{font-size:13px;font-weight:700;color:#344054}input,select,textarea{width:100%;margin-top:6px;padding:12px;border:1px solid #d0d5dd;border-radius:6px;font:inherit;font-size:14px}
+    textarea{min-height:95px;resize:vertical}.full{grid-column:1/-1}form .btn{width:100%;font-size:15px}
+    footer{background:#0b1d35;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .wa{position:fixed;right:20px;bottom:20px;background:#168b55;color:#fff;border-radius:30px;padding:12px 17px;font-weight:700;box-shadow:0 5px 20px #0003;z-index:9}
+    @media(max-width:800px){nav{display:none}.countries,.service-grid{grid-template-columns:repeat(2,1fr)}.why-grid,.contact-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.hero{padding:78px 0}}
+    @media(max-width:520px){.countries,.service-grid,.steps{grid-template-columns:1fr}section{padding:58px 0}form{grid-template-columns:1fr}.full{grid-column:auto}.btn.secondary{margin:10px 0 0}.hero p{font-size:16px}}
+  </style>
 </head>
-
 <body>
-
 <header>
   <div class="container nav">
-    <a class="logo" href="#home">
-      <img src="aim2abroad_logo.png" alt="Aim2Abroad Education">
-    </a>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About Us</a>
-      <a href="#destinations">Destinations</a>
-      <a href="#services">Services</a>
-      <a href="#agents">Agent Partners</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <a class="brand" href="#home" aria-label="Aim2Abroad Education home"><img src="aim2abroad_logo.png" alt="Aim2Abroad Education logo" style="height:80px;max-width:210px;object-fit:contain;vertical-align:middle"></a>
+    <nav><a href="#home">Home</a><a href="#destinations">Destinations</a><a href="#services">Our Services</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#contact">Enquire Now</a>
   </div>
 </header>
 
 <main>
 <section class="hero" id="home">
+  <div class="container hero-copy">
+    <div class="eyebrow">Explore opportunities beyond borders</div>
+    <h1>Your Global Education Journey Starts Here.</h1>
+    <p>Discover international study opportunities and get guidance through your university application journey with Aim2Abroad Education.</p>
+    <a class="btn" href="#contact">Start Your Enquiry</a>
+    <a class="btn secondary" href="#destinations">Explore Destinations</a>
+  </div>
+</section>
+
+<section id="destinations">
   <div class="container">
-    <div class="hero-content">
-      <div class="eyebrow">Your Global Education Partner</div>
-      <h1>Explore the World.<br>Build Your Future.</h1>
-      <p>
-        Your journey to international education starts here.
-        Get expert guidance for university admissions, course selection
-        and student visa processes across leading study destinations.
-      </p>
-      <div class="hero-actions">
-        <a class="btn" href="#contact">Start Your Journey</a>
-        <a class="outline-btn" href="#destinations">Explore Destinations</a>
-      </div>
+    <div class="section-head"><div class="eyebrow dark">Study destinations</div><h2>Explore the World of Opportunities</h2><p>Explore study destinations and find the option that best matches your academic goals.</p></div>
+    <div class="grid countries">
+      <article class="country"><img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80" alt="London city"><div><h3>United Kingdom</h3><p>Explore universities, courses and study options across the UK.</p></div></article>
+      <article class="country"><img src="https://images.unsplash.com/photo-1519832979-6fa011b87667?auto=format&fit=crop&w=800&q=80" alt="Canada city"><div><h3>Canada</h3><p>Discover institutions and programmes in Canada.</p></div></article>
+      <article class="country"><img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=800&q=80" alt="Australia coastline"><div><h3>Australia</h3><p>Explore education pathways and course opportunities.</p></div></article>
+      <article class="country"><img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=800&q=80" alt="United States city"><div><h3>United States</h3><p>Learn about study options at US institutions.</p></div></article>
+      <article class="country"><img src="https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=800&q=80" alt="New Zealand landscape"><div><h3>New Zealand</h3><p>Consider programmes and institutions in New Zealand.</p></div></article>
+      <article class="country"><img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80" alt="European city" onerror="this.style.display='none'"><div><h3>Europe</h3><p>Explore selected study opportunities across Europe.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head"><div class="eyebrow dark">How we can help</div><h2>Guidance at Every Step</h2><p>Practical support to help you understand your options and prepare your applications.</p></div>
+    <div class="grid service-grid">
+      <article class="service"><div class="symbol">⌕</div><h3>Course & University Selection</h3><p>Explore courses and institutions aligned with your interests and academic background.</p></article>
+      <article class="service"><div class="symbol">▤</div><h3>Application Assistance</h3><p>Understand application requirements and prepare your university application.</p></article>
+      <article class="service"><div class="symbol">✓</div><h3>Document Guidance</h3><p>Get guidance on the documents commonly required during the admission process.</p></article>
+      <article class="service"><div class="symbol">◎</div><h3>Offer & Admission Updates</h3><p>Understand offer conditions and the next steps communicated by institutions.</p></article>
+      <article class="service"><div class="symbol">✈</div><h3>Pre-departure Guidance</h3><p>Prepare for practical steps before beginning your international study journey.</p></article>
+      <article class="service"><div class="symbol">？</div><h3>Student Support</h3><p>Get clear answers to your questions throughout the application journey.</p></article>
     </div>
   </div>
 </section>
 
 <section id="about">
-  <div class="container intro-grid">
-    <div>
-      <div class="eyebrow">About Aim2Abroad</div>
-      <h2>Making International Education More Accessible</h2>
-      <p>
-        Aim2Abroad Education is an international education consultancy
-        helping students explore global study opportunities and make
-        informed decisions about their academic future.
-      </p>
-      <p>
-        From choosing the right destination and course to university
-        applications and visa guidance, we aim to make the process
-        clearer, more organised and student-focused.
-      </p>
-      <a class="btn btn-blue" href="#contact">Talk to Our Team</a>
+  <div class="container why-grid">
+    <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1100&q=85" alt="Students studying together">
+    <div><div class="eyebrow dark">About Aim2Abroad Education</div><h2 style="color:var(--navy);font-size:32px;line-height:1.2">Helping You Take the Next Step Towards Your Global Ambitions</h2>
+      <p style="color:var(--muted)">We support students in exploring international education options and understanding the steps involved in applying to institutions abroad.</p>
+      <ul class="checks"><li>Guidance on study destinations and course options</li><li>Support with application preparation</li><li>Clear communication about requirements and next steps</li><li>Student-focused assistance</li></ul>
+      <a class="btn" href="#contact">Speak With Our Team</a>
     </div>
-    <div class="intro-image" role="img" aria-label="University students on campus"></div>
   </div>
 </section>
 
-<section class="destinations" id="destinations">
+<section style="background:#fff">
   <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">Where Would You Like to Study?</div>
-      <h2>Explore Your Study Destinations</h2>
-      <p>Discover international education opportunities and find a destination that matches your academic goals.</p>
-    </div>
-
-    <div class="destination-grid">
-      <article class="destination">
-        <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80" alt="London, United Kingdom">
-        <div class="destination-info">
-          <span class="tag">Primary Destination</span>
-          <h3>United Kingdom</h3>
-          <p>Explore undergraduate and postgraduate study opportunities at UK institutions.</p>
-        </div>
-      </article>
-
-      <article class="destination">
-        <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80" alt="Australia">
-        <div class="destination-info">
-          <span class="tag">Study Destination</span>
-          <h3>Australia</h3>
-          <p>Explore courses and international education opportunities across Australia.</p>
-        </div>
-      </article>
-
-      <article class="destination">
-        <img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=800&q=80" alt="Canada">
-        <div class="destination-info">
-          <span class="tag">Study Destination</span>
-          <h3>Canada</h3>
-          <p>Discover Canadian colleges and universities and their available programmes.</p>
-        </div>
-      </article>
-
-      <article class="destination">
-        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80" alt="Germany">
-        <div class="destination-info">
-          <span class="tag">Study Destination</span>
-          <h3>Germany</h3>
-          <p>Explore academic pathways and international study options in Germany.</p>
-        </div>
-      </article>
-
-      <article class="destination">
-        <img src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=800&q=80" alt="New Zealand">
-        <div class="destination-info">
-          <span class="tag">Study Destination</span>
-          <h3>New Zealand</h3>
-          <p>Learn about higher education opportunities in New Zealand.</p>
-        </div>
-      </article>
-
-      <article class="destination">
-        <img src="https://images.unsplash.com/photo-1491557345352-5929e343eb89?auto=format&fit=crop&w=800&q=80" alt="Europe">
-        <div class="destination-info">
-          <span class="tag">Study Destination</span>
-          <h3>Europe</h3>
-          <p>Explore international study options across a range of European countries.</p>
-        </div>
-      </article>
+    <div class="section-head"><div class="eyebrow dark">Your journey</div><h2>Simple Steps. Clear Guidance.</h2><p>Every student's journey is different. Here's a simple overview of the typical process.</p></div>
+    <div class="grid steps">
+      <div class="step"><b>STEP 01</b><h3>Share Your Goals</h3><p>Tell us about your education, interests and preferred destination.</p></div>
+      <div class="step"><b>STEP 02</b><h3>Explore Your Options</h3><p>Review suitable course and institution options based on your profile.</p></div>
+      <div class="step"><b>STEP 03</b><h3>Prepare Your Application</h3><p>Understand the documents and application steps required.</p></div>
+      <div class="step"><b>STEP 04</b><h3>Follow Your Progress</h3><p>Stay informed about updates and next steps from the institution.</p></div>
     </div>
   </div>
 </section>
 
-<section id="services">
+<section class="contact" id="contact">
   <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">How We Help</div>
-      <h2>Our Services</h2>
-      <p>Guidance at every important stage of your international education journey.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service">
-        <div class="number">01</div>
-        <h3>Career & Course Guidance</h3>
-        <p>Explore courses and study pathways based on your academic background and future goals.</p>
-      </div>
-      <div class="service">
-        <div class="number">02</div>
-        <h3>University Admissions</h3>
-        <p>Assistance with university shortlisting, application preparation and admission processes.</p>
-      </div>
-      <div class="service">
-        <div class="number">03</div>
-        <h3>Student Visa Guidance</h3>
-        <p>Guidance on visa documentation and application preparation according to destination requirements.</p>
-      </div>
-      <div class="service">
-        <div class="number">04</div>
-        <h3>Application Support</h3>
-        <p>Support with application documents, follow-ups and communication throughout the process.</p>
-      </div>
-      <div class="service">
-        <div class="number">05</div>
-        <h3>Pre-Departure Guidance</h3>
-        <p>Practical information to help students prepare for their international education journey.</p>
-      </div>
-      <div class="service">
-        <div class="number">06</div>
-        <h3>Agent Partnerships</h3>
-        <p>Collaboration opportunities for education consultants and recruitment professionals.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="why">
-  <div class="container">
-    <div class="section-heading">
-      <div class="eyebrow">The Aim2Abroad Approach</div>
-      <h2>Guidance That Moves You Forward</h2>
-      <p>We focus on clear communication and structured support throughout the student journey.</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-item">
-        <h3>Student Focus</h3>
-        <p>Guidance centred on individual academic backgrounds and aspirations.</p>
-      </div>
-      <div class="why-item">
-        <h3>Multiple Destinations</h3>
-        <p>Explore study opportunities across several international destinations.</p>
-      </div>
-      <div class="why-item">
-        <h3>Application Support</h3>
-        <p>Assistance through important stages of the admission process.</p>
-      </div>
-      <div class="why-item">
-        <h3>Clear Communication</h3>
-        <p>Practical updates and guidance to help you understand the next steps.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="agent" id="agents">
-  <div class="container agent-inner">
-    <div>
-      <div class="eyebrow">Grow Together</div>
-      <h2>Become an Aim2Abroad Partner</h2>
-      <p>
-        Are you an education consultant or student recruitment professional?
-        Connect with Aim2Abroad Education to explore agent collaboration
-        opportunities, university application support and destination options.
-      </p>
-    </div>
-    <a class="btn btn-blue" href="https://wa.me/918968461137?text=Hello%20Aim2Abroad%2C%20I%20am%20interested%20in%20an%20agent%20partnership.">Partner With Us</a>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="container contact-grid">
-    <div>
-      <div class="eyebrow">Get In Touch</div>
-      <h2>Let's Plan Your Global Education Journey</h2>
-      <p>Have questions about studying abroad? Contact our team to discuss your academic plans and explore possible options.</p>
-      <div class="contact-details">
-        <p><strong>Website:</strong> aim2abroad.com</p>
-        <p><strong>Email:</strong> info@aim2abroad.com</p>
-        <p><strong>Phone / WhatsApp:</strong> +91 89684 61137</p>
-        <p><strong>Office:</strong> Sector 70, Sahibzada Ajeet Singh Nagar (Mohali), Chandigarh, India</p>
-      </div>
-    </div>
-    <div class="contact-panel">
-      <h3>Start a Conversation</h3>
-      <p>Tell us whether you are a student looking for study options or an education consultant interested in collaboration.</p>
-      <a class="btn btn-blue" href="https://wa.me/918968461137?text=Hello%20Aim2Abroad%20Education%2C%20I%20would%20like%20to%20enquire%20about%20studying%20abroad.">Student Enquiry on WhatsApp</a>
-      <br><br>
-      <a class="btn" href="mailto:info@aim2abroad.com?subject=Study%20Abroad%20Enquiry">Email Our Team</a>
+    <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Let's Discuss Your Study Plans</h2><p>Share a few details and our team can get in touch to understand how we may assist you.</p></div>
+    <div class="contact-grid">
+      <div class="contact-info"><h2>Take the First Step</h2><p>Have questions about courses, universities or destinations? Send us an enquiry.</p><p><strong>Email:</strong> info@aim2abroad.com</p><p><strong>WhatsApp:</strong> +91 89684 61137</p><p><strong>Address:</strong> Sector 70, Sahibzada Ajeet Singh Nagar (Mohali), Chandigarh, India</p></div>
+      <form id="enquiryForm">
+        <label>Full name<input name="name" required placeholder="Your full name"></label>
+        <label>Phone / WhatsApp<input name="phone" required placeholder="+91"></label>
+        <label>Email address<input name="email" type="email" placeholder="you@example.com"></label>
+        <label>Preferred destination<select name="destination" required><option value="">Select destination</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>United States</option><option>New Zealand</option><option>Europe</option><option>Other / Not sure</option></select></label>
+        <label class="full">Your message<textarea name="message" placeholder="Tell us about your study plans"></textarea></label>
+        <div class="full"><button class="btn" type="submit">Send Enquiry on WhatsApp</button><p style="font-size:12px;color:#667085;margin:9px 0 0">Your enquiry will open in WhatsApp so you can review and send it directly to our team.</p></div>
+      </form>
     </div>
   </div>
 </section>
 </main>
-
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <img class="footer-logo" src="aim2abroad_logo.png" alt="Aim2Abroad Education logo">
-        <p style="margin-top:14px">Your Global Education Partner.</p>
-      </div>
-      <div>
-        <h3>Quick Links</h3>
-        <p><a href="#about">About Us</a></p>
-        <p><a href="#destinations">Study Destinations</a></p>
-        <p><a href="#services">Our Services</a></p>
-        <p><a href="#agents">Agent Partnerships</a></p>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <p>info@aim2abroad.com</p>
-        <p>+91 89684 61137</p>
-        <p>aim2abroad.com</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      © 2026 Aim2Abroad Education. All Rights Reserved.
-      <p>Admission and visa outcomes are subject to university and immigration authority decisions.</p>
-    </div>
-  </div>
-</footer>
-
-<a class="whatsapp" href="https://wa.me/918968461137?text=Hello%20Aim2Abroad%20Education%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener">WhatsApp Us</a>
-
+<footer><div class="container foot"><div><strong>Aim2Abroad Education</strong><br>Supporting your international education journey.</div><div>© <span id="year"></span> Aim2Abroad Education. All rights reserved.</div></div></footer>
+<a class="wa" id="waLink" href="#contact" aria-label="Contact on WhatsApp">WhatsApp Us</a>
+<script>
+  // IMPORTANT: Replace this with your WhatsApp number including country code, digits only.
+  const BUSINESS_WHATSAPP = "918968461137";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("waLink").addEventListener("click", function(e){
+    if (BUSINESS_WHATSAPP.includes("X")) { e.preventDefault(); document.getElementById("contact").scrollIntoView(); }
+    else { e.preventDefault(); window.open("https://wa.me/" + BUSINESS_WHATSAPP, "_blank"); }
+  });
+  document.getElementById("enquiryForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    if (BUSINESS_WHATSAPP.includes("X")) { alert("Please add your business WhatsApp number in the website code before using the enquiry form."); return; }
+    const d = new FormData(this);
+    const msg = `New website enquiry%0AName: ${encodeURIComponent(d.get("name"))}%0APhone: ${encodeURIComponent(d.get("phone"))}%0AEmail: ${encodeURIComponent(d.get("email"))}%0ADestination: ${encodeURIComponent(d.get("destination"))}%0AMessage: ${encodeURIComponent(d.get("message"))}`;
+    window.open("https://wa.me/" + BUSINESS_WHATSAPP + "?text=" + msg, "_blank");
+  });
+</script>
 </body>
 </html>
